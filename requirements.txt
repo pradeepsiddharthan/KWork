@@ -1,0 +1,8 @@
+fastapi==0.115.0
+uvicorn==0.30.6
+pymupdf==1.24.10
+ebooklib==0.18
+beautifulsoup4==4.12.3
+lxml==5.2.2
+nltk==3.9.1
+rapidfuzz==3.9.7
